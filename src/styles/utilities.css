@@ -1,0 +1,29 @@
+/* 工具类 */
+.streamContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 15px auto;
+}
+
+.video-container {
+    width: 100%;
+    min-height: 300px;
+    background: #000;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.video-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.video-player {
+    width: 100%;
+    height: 400px;
+}

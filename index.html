@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>多功能在线工具集</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="./css/video-js.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- 头部容器 -->
+  <div id="header-container"></div>
+
+  <!-- 主内容区 -->
+  <main class="container">
+    <!-- 英雄区域 -->
+    <div id="hero-container"></div>
+    
+    <!-- 分类菜单 -->
+    <div id="category-container"></div>
+    
+    <!-- 工具网格 -->
+    <section id="tools">
+      <h2 style="text-align: center; margin-bottom: 2rem; color: var(--secondary-color);">可用工具</h2>
+      <div class="tools-grid">
+        <!-- 工具卡片将通过JS动态生成 -->
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚容器 -->
+  <div id="footer-container"></div>
+
+  <!-- 工具模态框 -->
+  <div id="toolModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeModal()">&times;</span>
+      <div class="modal-header">
+        <h2 id="modalTitle">工具名称</h2>
+      </div>
+      <div id="modalBody">
+        <!-- 工具内容会动态加载到这里 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 引入必要的JS库 -->
+  <script src="./libs/hls.js"></script>
+  <script src="./libs/bpmn-viewer.development.js"></script>
+  <script src="./libs/qrcode.min.js"></script>
+  <script src="./libs/tesseract.min.js"></script>
+  <script src="./libs/video.min.js"></script>
+  <script src="./libs/flv.min.js"></script>
+
+  <!-- 主入口脚本 -->
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>

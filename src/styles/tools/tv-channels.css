@@ -1,0 +1,145 @@
+/* 电视直播模块样式 */
+.tv-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tv-player-container {
+    position: relative;
+    background: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.tv-player {
+    width: 100%;
+    height: 400px;
+}
+
+.tv-controls {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 0 0 8px 8px;
+}
+
+.channel-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.channel-item {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.channel-item:hover {
+    transform: translateY(-5px);
+}
+
+.channel-thumb {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.channel-info {
+    padding: 10px;
+    text-align: center;
+}
+
+.channel-name {
+    font-weight: 600;
+    color: var(--dark-color);
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.channel-category {
+    font-size: 0.8rem;
+    color: var(--gray-color);
+}
+
+.tv-search {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.tv-search input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    font-size: 1rem;
+}
+
+.tv-search button {
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.tv-search button:hover {
+    background: var(--secondary-color);
+}
+
+.tv-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.tv-category {
+    padding: 8px 15px;
+    background: #f0f4ff;
+    color: var(--primary-color);
+    border-radius: 30px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tv-category.active, .tv-category:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+.warning-message {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+    border: 1px solid #ffeaa7;
+}
+
+@media (max-width: 768px) {
+    .tv-player {
+        height: 250px;
+    }
+    
+    .channel-list {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+    
+    .channel-thumb {
+        height: 80px;
+    }
+}

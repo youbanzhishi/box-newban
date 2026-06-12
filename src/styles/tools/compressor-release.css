@@ -1,0 +1,129 @@
+/* 释放时间计算器样式 */
+.audio-table-container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.category-header {
+    background-color: #738dbc;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.table-header {
+    background: linear-gradient(135deg, #4a6fa5, #2c3e50);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.table-header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.table-header p {
+    margin: 10px 0 0;
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #2c3e50;
+    font-weight: 600;
+    text-align: left;
+    padding: 15px 12px;
+    border-bottom: 2px solid #d1d9e6;
+    position: sticky;
+    top: 0;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eaeef5;
+    vertical-align: top;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fafc;
+}
+
+tr:hover {
+    background-color: #f0f4f8;
+    transition: background-color 0.2s;
+}
+
+.instrument {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.highlight {
+    color: #2980b9;
+    font-weight: 500;
+}
+
+.param-range {
+    display: block;
+    color: #27ae60;
+    font-weight: 500;
+}
+
+.param-value {
+    display: block;
+    color: #e74c3c;
+    font-weight: 500;
+}
+
+.important-note {
+    position: relative;
+    padding-left: 20px;
+}
+
+.important-note:before {
+    content: "→";
+    color: #3498db;
+    position: absolute;
+    left: 5px;
+    font-weight: bold;
+}
+
+.footer-note {
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+@media (max-width: 768px) {
+    .audio-table-container {
+        border-radius: 5px;
+    }
+    
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    th, td {
+        padding: 10px 8px;
+        font-size: 0.9rem;
+    }
+    
+    .table-header h1 {
+        font-size: 1.5rem;
+    }
+}
